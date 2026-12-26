@@ -3,6 +3,8 @@ import { NavLinks, type NavLink } from "./NavLinks";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import {
   InstagramLogoIcon,
+  XLogoIcon,
+  YoutubeLogoIcon,
   DiscordLogoIcon,
   EnvelopeSimpleIcon,
 } from "@phosphor-icons/react/ssr";
@@ -33,6 +35,12 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         <div className={styles.social}>
           <a href={EXTERNAL_LINKS.instagram} aria-label="Instagram" target="_blank" rel="noreferrer">
             <InstagramLogoIcon />
+          </a>
+          <a href={EXTERNAL_LINKS.x} aria-label="X" target="_blank" rel="noreferrer">
+            <XLogoIcon />
+          </a>
+          <a href={EXTERNAL_LINKS.youtube} aria-label="YouTube" target="_blank" rel="noreferrer">
+            <YoutubeLogoIcon />
           </a>
           <a href={EXTERNAL_LINKS.discord} aria-label="Discord" target="_blank" rel="noreferrer">
             <DiscordLogoIcon />

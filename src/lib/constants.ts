@@ -5,13 +5,17 @@
 export const EXTERNAL_LINKS = {
   vetusRexSite: "https://vetusrex.online",
   vetusRexItch: "https://itch.io", // TODO: URL real del juego en itch.io
-  instagram: "https://instagram.com", // TODO: handle real
+  instagram: "https://www.instagram.com/vetusrexofficial/",
+  x: "https://x.com/VetusRex",
+  youtube: "https://www.youtube.com/@vetusrexofficial",
   discord: "https://discord.com", // TODO: invite real
 } as const;
 
 export const STUDIO = {
   email: "hola@tiki-tiki.studio", // TODO: email real del estudio
-  instagramHandle: "@tikitikistudios", // TODO: handle real
+  instagramHandle: "@vetusrexofficial",
+  xHandle: "@VetusRex",
+  youtubeHandle: "@vetusrexofficial",
 } as const;
 
 export const ASSETS = {

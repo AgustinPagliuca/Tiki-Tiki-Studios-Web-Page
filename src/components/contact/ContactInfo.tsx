@@ -1,6 +1,8 @@
 import {
   EnvelopeSimpleIcon,
   InstagramLogoIcon,
+  XLogoIcon,
+  YoutubeLogoIcon,
   DiscordLogoIcon,
 } from "@phosphor-icons/react/ssr";
 import { EXTERNAL_LINKS, STUDIO } from "@/lib/constants";
@@ -24,6 +26,18 @@ export function ContactInfo({
           <InstagramLogoIcon className={styles.icon} />
           <a href={EXTERNAL_LINKS.instagram} target="_blank" rel="noreferrer">
             {STUDIO.instagramHandle}
+          </a>
+        </li>
+        <li>
+          <XLogoIcon className={styles.icon} />
+          <a href={EXTERNAL_LINKS.x} target="_blank" rel="noreferrer">
+            {STUDIO.xHandle}
+          </a>
+        </li>
+        <li>
+          <YoutubeLogoIcon className={styles.icon} />
+          <a href={EXTERNAL_LINKS.youtube} target="_blank" rel="noreferrer">
+            {STUDIO.youtubeHandle}
           </a>
         </li>
         <li>

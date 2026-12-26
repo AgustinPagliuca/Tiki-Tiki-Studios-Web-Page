@@ -53,7 +53,7 @@ NEXT_PUBLIC_FORMSPREE_FORM_ID=tu_id_de_formspree
 | `pnpm build` | Build de producción |
 | `pnpm start` | Sirve el build de producción |
 | `pnpm lint` | ESLint |
-| `pnpm test` | Tests (datos del equipo y layout) |
+| `pnpm test` | Tests (equipo, redes y layout) |
 
 ## Estructura
 
