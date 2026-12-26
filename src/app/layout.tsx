@@ -41,7 +41,8 @@ export default async function RootLayout({
       lang={locale}
       className={`${oxanium.variable} ${saira.variable} ${caveat.variable}`}
     >
-      <body>{children}</body>
+      {/* Extensiones como ColorZilla agregan atributos al body antes de hidratar. */}
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }
