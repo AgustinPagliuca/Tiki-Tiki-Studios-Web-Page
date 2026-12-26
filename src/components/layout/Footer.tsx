@@ -4,7 +4,6 @@ import {
   XLogoIcon,
   YoutubeLogoIcon,
   DiscordLogoIcon,
-  GameControllerIcon,
 } from "@phosphor-icons/react/ssr";
 import { EXTERNAL_LINKS } from "@/lib/constants";
 import type { Locale } from "@/i18n/config";
@@ -33,9 +32,6 @@ export function Footer({
         </a>
         <a href={EXTERNAL_LINKS.discord} aria-label="Discord" target="_blank" rel="noreferrer">
           <DiscordLogoIcon />
-        </a>
-        <a href={EXTERNAL_LINKS.vetusRexItch} aria-label="itch.io" target="_blank" rel="noreferrer">
-          <GameControllerIcon />
         </a>
       </div>
       <p className={styles.madeIn}>{dict.footer.madeIn}</p>

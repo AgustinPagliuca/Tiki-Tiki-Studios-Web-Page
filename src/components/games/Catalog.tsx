@@ -58,9 +58,6 @@ export function Catalog({ games }: { games: Dictionary["games"] }) {
               {games.featured.ctaSite}
               <ArrowUpRightIcon />
             </Button>
-            <Button href={EXTERNAL_LINKS.vetusRexItch} variant="ghost" external>
-              {games.featured.ctaItch}
-            </Button>
           </div>
         </div>
       </motion.article>

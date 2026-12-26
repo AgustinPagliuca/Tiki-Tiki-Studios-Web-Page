@@ -8,7 +8,7 @@ Sitio de presentación del estudio de videojuegos Tiki-Tiki Studios, para presen
 - **Hosting:** Vercel.
 - **Páginas:** Inicio, Nosotros, Juegos, Contacto.
 - **Idioma:** arranca en español, pero la estructura debe dejarse preparada para inglés (i18n) desde el principio. Textos en archivos de traducción, no incrustados en el código.
-- **Juego destacado:** Vetus Rex – The Origin (RPG de mundo abierto, dark fantasy, "Próximamente" en itch.io). Tiene su propio sitio en vetusrex.online: la web del estudio lo presenta y enlaza, NO lo replica.
+- **Juego destacado:** Vetus Rex – The Origin (RPG de mundo abierto, dark fantasy, "Próximamente"). Tiene su propio sitio en vetusrex.online: la web del estudio lo presenta y enlaza, NO lo replica.
 - **Contacto:** formulario funcional vía Formspree. El form ID va como variable de entorno (se completa cuando exista el mail). No hardcodear el ID.
 
 ## Antes de codificar

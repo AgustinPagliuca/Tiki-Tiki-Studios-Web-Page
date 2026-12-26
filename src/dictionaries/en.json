@@ -25,7 +25,6 @@
       "title": "Vetus Rex — The Origin",
       "description": "Step into a vast, unexplored world and uncover the secrets hidden within the enigmatic lands of the Old King. Rise as the hero who will shape the fate of the world as we know it. Are you ready?",
       "ctaSite": "vetusrex.online",
-      "ctaItch": "itch.io",
       "artLabel": "Key art · Vetus Rex"
     }
   },
@@ -103,8 +102,7 @@
       "tag": "Coming soon",
       "title": "Vetus Rex — The Origin",
       "description": "Step into a vast, unexplored world and uncover the secrets hidden within the enigmatic lands of the Old King. Rise as the hero who will shape the fate of the world as we know it. Are you ready?",
-      "ctaSite": "vetusrex.online",
-      "ctaItch": "itch.io"
+      "ctaSite": "vetusrex.online"
     },
     "upcoming": ["New title on the way", "Room for more"]
   },

@@ -33,9 +33,6 @@ export function FeaturedGame({
               {content.ctaSite}
               <ArrowUpRightIcon />
             </Button>
-            <Button href={EXTERNAL_LINKS.vetusRexItch} variant="ghost" external>
-              {content.ctaItch}
-            </Button>
           </div>
         </div>
         <div className={styles.thumb}>

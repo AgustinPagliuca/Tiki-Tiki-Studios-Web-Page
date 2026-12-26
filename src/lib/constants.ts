@@ -4,7 +4,6 @@
 
 export const EXTERNAL_LINKS = {
   vetusRexSite: "https://vetusrex.online",
-  vetusRexItch: "https://itch.io", // TODO: URL real del juego en itch.io
   instagram: "https://www.instagram.com/vetusrexofficial/",
   x: "https://x.com/VetusRex",
   youtube: "https://www.youtube.com/@vetusrexofficial",
