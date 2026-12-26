@@ -11,7 +11,7 @@ export const EXTERNAL_LINKS = {
 } as const;
 
 export const STUDIO = {
-  email: "hola@tiki-tiki.studio", // TODO: email real del estudio
+  email: "contact@vetusrex.online",
   instagramHandle: "@vetusrexofficial",
   xHandle: "@VetusRex",
   youtubeHandle: "@vetusrexofficial",

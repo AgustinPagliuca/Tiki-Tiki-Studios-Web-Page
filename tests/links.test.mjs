@@ -21,3 +21,7 @@ for (const [key, host] of Object.entries(NETWORKS)) {
     assert.equal(`@${profile}`, STUDIO[`${key}Handle`]);
   });
 }
+
+test("el email usa un dominio propio", () => {
+  assert.equal(STUDIO.email.split("@")[1], new URL(EXTERNAL_LINKS.vetusRexSite).host);
+});
